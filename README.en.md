@@ -1,4 +1,11 @@
 # Monitor Dashboard
+
+[![Docker Image Version](https://shields.io)](https://docker.com)
+[![Docker Pulls](https://shields.io)](https://docker.com)
+[![GitHub Release](https://shields.io)](https://github.com)
+[![GitHub Pre-Release](https://shields.io?include_prereleases&label=pre-release)](https://github.com)
+[![Downloads](https://shields.io)](https://github.com)
+
 ### Monitor is similar to [Monitorr](https://github.com/Monitorr/Monitorr)
 
 ![bild3](https://github.com/user-attachments/assets/2509faf2-2b43-4491-81d1-c98f64d181af)

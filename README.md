@@ -1,4 +1,11 @@
 #  Monitor Dashboard
+
+[![Docker Image Version](https://shields.io)](https://docker.com)
+[![Docker Pulls](https://shields.io)](https://docker.com)
+[![GitHub Release](https://shields.io)](https://github.com)
+[![GitHub Pre-Release](https://shields.io?include_prereleases&label=pre-release)](https://github.com)
+[![Downloads](https://shields.io)](https://github.com)
+
 ### [Englisch](https://github.com/Wolf2000Pi/monitor/blob/main/README.en.md)
 ### Monitor ist so ähnlich wie [Monitorr](https://github.com/Monitorr/Monitorr)
 
